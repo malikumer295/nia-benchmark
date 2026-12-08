@@ -1,0 +1,7 @@
+algo,param,func,orders_of_magnitude
+acor,q,rastrigin,0.9208169004368619
+acor,q,sphere,0.0
+bat,fmax,rastrigin,0.125575799463173
+bat,fmax,sphere,6.891190983896676
+pso,w,rastrigin,1.2295203547212377
+pso,w,sphere,10.53272208330823

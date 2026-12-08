@@ -1,0 +1,86 @@
+{
+  "algos": {
+    "pso": {
+      "label": "PSO",
+      "params": {
+        "n": 30,
+        "w": 0.7298,
+        "c1": 1.49618,
+        "c2": 1.49618,
+        "vmax_frac": 0.2
+      }
+    },
+    "bat": {
+      "label": "Bat",
+      "params": {
+        "n": 30,
+        "fmin": 0.0,
+        "fmax": 2.0,
+        "A0": 1.0,
+        "r0": 0.5,
+        "alpha": 0.9,
+        "gamma": 0.9
+      }
+    },
+    "acor": {
+      "label": "ACO_R",
+      "params": {
+        "k": 50,
+        "m": 2,
+        "q": 0.0001,
+        "xi": 0.85
+      }
+    }
+  },
+  "functions": {
+    "sphere": {
+      "lb": -100.0,
+      "ub": 100.0,
+      "desc": "unimodal, separable - tests pure convergence speed"
+    },
+    "rosenbrock": {
+      "lb": -30.0,
+      "ub": 30.0,
+      "desc": "unimodal-ish narrow curved valley - tests exploitation"
+    },
+    "ackley": {
+      "lb": -32.768,
+      "ub": 32.768,
+      "desc": "multimodal, flat outer region with a deep central funnel"
+    },
+    "rastrigin": {
+      "lb": -5.12,
+      "ub": 5.12,
+      "desc": "highly multimodal, regular grid of local optima - tests exploration"
+    }
+  },
+  "dims": [
+    10,
+    30
+  ],
+  "runs": 30,
+  "budget_per_dim": 10000,
+  "base_seed": 2026,
+  "targets": [
+    100.0,
+    10.0,
+    1.0,
+    0.1,
+    0.01,
+    0.0001,
+    1e-06,
+    1e-08
+  ],
+  "workers": 4,
+  "total_wallclock_s": 1878.63,
+  "environment": {
+    "python": "3.15.2",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "platform": "Windows-11-10.0.26100-SP0",
+    "processor": "Intel64 Family 6 Model 142 Stepping 10, GenuineIntel",
+    "cpu_count": 8
+  },
+  "date": "2026-12-01 20:24:13"
+}
