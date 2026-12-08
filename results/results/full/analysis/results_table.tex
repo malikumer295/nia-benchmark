@@ -1,0 +1,43 @@
+\begin{table}
+\centering
+\caption{Final error (median / IQR), success rate and ERT to target $10^{-2}$, mean runtime. Errors below $10^{-8}$ reported as $10^{-8}$.}
+\label{tab:results}
+\scriptsize
+\begin{tabular}{llrrrrr}
+\hline
+Problem & Alg. & Median & IQR & Succ. & ERT & Time [s] \\
+\hline
+Sphere D=10 & PSO & \underline{1.00e-08} & 0 & 100\% & 3.06e+03 & 0.48 \\
+ & Bat & 4.53e-05 & 3.02 & 70\% & 9.11e+04 & 0.86 \\
+ & ACO\_R & \underline{1.00e-08} & 0 & 100\% & 1e+03 & 10.97 \\
+\hline
+Sphere D=30 & PSO & \underline{1.00e-08} & 0 & 100\% & 1.02e+04 & 1.60 \\
+ & Bat & 5.17e+03 & 4e+03 & 0\% & inf & 2.72 \\
+ & ACO\_R & \underline{1.00e-08} & 0 & 100\% & 4.13e+03 & 35.49 \\
+\hline
+Rosenbrock D=10 & PSO & 0.0154 & 0.107 & 47\% & 1.99e+05 & 0.64 \\
+ & Bat & 1.73 & 8.77 & 0\% & inf & 0.94 \\
+ & ACO\_R & \underline{2.89e-07} & 2.99 & 73\% & 7.20e+04 & 14.07 \\
+\hline
+Rosenbrock D=30 & PSO & 3.61 & 5.36 & 23\% & 1.20e+06 & 2.47 \\
+ & Bat & 13.1 & 3.28 & 0\% & inf & 3.20 \\
+ & ACO\_R & \underline{1.00e-08} & 3.99 & 70\% & 2.21e+05 & 44.39 \\
+\hline
+Ackley D=10 & PSO & \underline{1.00e-08} & 0 & 100\% & 4.02e+03 & 0.57 \\
+ & Bat & 17.2 & 1.3 & 0\% & inf & 0.94 \\
+ & ACO\_R & 1.16 & 1.65 & 47\% & 1.16e+05 & 13.87 \\
+\hline
+Ackley D=30 & PSO & \underline{1.84} & 0.912 & 10\% & 2.71e+06 & 2.36 \\
+ & Bat & 17.9 & 0.79 & 0\% & inf & 3.28 \\
+ & ACO\_R & 6.02 & 3.97 & 0\% & inf & 46.91 \\
+\hline
+Rastrigin D=10 & PSO & \underline{5.97} & 6.47 & 0\% & inf & 0.62 \\
+ & Bat & 51.3 & 19.1 & 0\% & inf & 0.86 \\
+ & ACO\_R & 19.9 & 13.9 & 0\% & inf & 13.97 \\
+\hline
+Rastrigin D=30 & PSO & \underline{63.7} & 33.1 & 0\% & inf & 2.22 \\
+ & Bat & 142 & 40.3 & 0\% & inf & 2.93 \\
+ & ACO\_R & 135 & 28.9 & 0\% & inf & 42.22 \\
+\hline
+\end{tabular}
+\end{table}

@@ -1,0 +1,33 @@
+{
+  "average_ranks": {
+    "pso": 1.375,
+    "acor": 1.625,
+    "bat": 3.0
+  },
+  "chi2": 13.066666666666666,
+  "p_value": 0.0014541505935435817,
+  "blocks": 8,
+  "note": "blocks = function x dimension, values = median final error",
+  "nemenyi_alpha": 0.05,
+  "nemenyi_cd": 1.1718502931892045,
+  "nemenyi_pairs": [
+    {
+      "a": "pso",
+      "b": "acor",
+      "rank_diff": 0.25,
+      "significant": false
+    },
+    {
+      "a": "pso",
+      "b": "bat",
+      "rank_diff": 1.625,
+      "significant": true
+    },
+    {
+      "a": "acor",
+      "b": "bat",
+      "rank_diff": 1.375,
+      "significant": true
+    }
+  ]
+}
